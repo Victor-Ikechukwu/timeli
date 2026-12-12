@@ -1,0 +1,299 @@
+[
+  {
+    "title": "HFFN: A Hybrid Feature Fusion Network for Representing Source Code",
+    "authors": [
+      "Shruthi D.",
+      "Chethan H. K.",
+      "Agughasi V. I."
+    ],
+    "venue": "Inteligencia Artificial",
+    "detail": "29(77), 55-77",
+    "year": 2026,
+    "type": "Journal article",
+    "area": "Language and source code",
+    "doi": "10.4114/intartif.vol29iss77pp55-77",
+    "crossref_citations": 0,
+    "quartile": "Q2"
+  },
+  {
+    "title": "HFFN for Java: A Hybrid Feature Fusion Network for Automated Code Summarization",
+    "authors": [
+      "Shruthi D.",
+      "Chethan H. K.",
+      "Agughasi V. I."
+    ],
+    "venue": "International Journal of Science and Research (IJSR)",
+    "detail": "1321-1337",
+    "year": 2026,
+    "type": "Journal article",
+    "area": "Language and source code",
+    "doi": "10.21275/sr26120174145",
+    "crossref_citations": 0,
+    "quartile": null
+  },
+  {
+    "title": "Optimized Segmentation and Hybrid Features for Accurate Diabetic Retinopathy Diagnosis",
+    "authors": [
+      "Prathibha S.",
+      "Madhusudhan K. N.",
+      "Agughasi V. I."
+    ],
+    "venue": "Lecture Notes in Networks and Systems, Springer",
+    "detail": "291-305",
+    "year": 2026,
+    "type": "Book chapter",
+    "area": "Eye",
+    "doi": "10.1007/978-981-95-2878-3_21",
+    "crossref_citations": 0,
+    "quartile": null
+  },
+  {
+    "title": "Firefly-Based Segmentation and Residual Deep Learning for Multi-Class Diabetic Retinopathy Detection",
+    "authors": [
+      "Prathibha S.",
+      "Madhusudhan K. N.",
+      "Agughasi V. I."
+    ],
+    "venue": "Inteligencia Artificial",
+    "detail": "28(76), 223-252",
+    "year": 2025,
+    "type": "Journal article",
+    "area": "Eye",
+    "doi": "10.4114/intartif.vol28iss76pp223-252",
+    "crossref_citations": 0,
+    "quartile": "Q2"
+  },
+  {
+    "title": "Optimizing ResNet50 and VGG19 Networks for Accurate COPD Diagnosis Through CXR Analysis",
+    "authors": [
+      "Agughasi V. I.",
+      "Bhimshetty S."
+    ],
+    "venue": "Lecture Notes in Electrical Engineering, Springer",
+    "detail": "307-320",
+    "year": 2025,
+    "type": "Book chapter",
+    "area": "Chest and lungs",
+    "doi": "10.1007/978-981-96-0165-3_23",
+    "crossref_citations": 1,
+    "quartile": null
+  },
+  {
+    "title": "A Novel Deep Learning-Based Technique for Automatic Source Code Summarization",
+    "authors": [
+      "Shruthi D.",
+      "Chethan H. K.",
+      "Agughasi V. I."
+    ],
+    "venue": "Lecture Notes in Networks and Systems, Springer",
+    "detail": "525-537",
+    "year": 2025,
+    "type": "Book chapter",
+    "area": "Language and source code",
+    "doi": "10.1007/978-3-032-06674-9_51",
+    "crossref_citations": 0,
+    "quartile": null
+  },
+  {
+    "title": "Evaluating the Feasibility of a Pre-processing Framework for Enhanced Text Information Extraction from Source Codes",
+    "authors": [
+      "Shruthi D.",
+      "Chethan H. K.",
+      "Agughasi V. I."
+    ],
+    "venue": "Lecture Notes in Networks and Systems, Springer",
+    "detail": "335-350",
+    "year": 2025,
+    "type": "Book chapter",
+    "area": "Language and source code",
+    "doi": "10.1007/978-981-96-5370-6_24",
+    "crossref_citations": 1,
+    "quartile": null
+  },
+  {
+    "title": "Enhancing Early Breast Cancer Detection with Infrared Thermography: A Comparative Evaluation of Deep Learning and Machine Learning Models",
+    "authors": [
+      "Jalloul R.",
+      "Krishnappa C. H.",
+      "Agughasi V. I.",
+      "Alkhatib R."
+    ],
+    "venue": "Technologies (MDPI)",
+    "detail": "13(1), 7",
+    "year": 2024,
+    "type": "Journal article",
+    "area": "Breast",
+    "doi": "10.3390/technologies13010007",
+    "crossref_citations": 29,
+    "quartile": "Q1"
+  },
+  {
+    "title": "Leveraging Transfer Learning for Efficient Diagnosis of COPD Using CXR Images and Explainable AI Techniques",
+    "authors": [
+      "Agughasi V. I."
+    ],
+    "venue": "Inteligencia Artificial",
+    "detail": "27(74), 133-151",
+    "year": 2024,
+    "type": "Journal article",
+    "area": "Chest and lungs",
+    "doi": "10.4114/intartif.vol27iss74pp133-151",
+    "crossref_citations": 10,
+    "quartile": "Q2"
+  },
+  {
+    "title": "The Superiority of Fine-tuning over Full-training for the Efficient Diagnosis of COPD from CXR Images",
+    "authors": [
+      "Agughasi V. I."
+    ],
+    "venue": "Inteligencia Artificial",
+    "detail": "27(74), 62-79",
+    "year": 2024,
+    "type": "Journal article",
+    "area": "Chest and lungs",
+    "doi": "10.4114/intartif.vol27iss74pp62-79",
+    "crossref_citations": 5,
+    "quartile": "Q2"
+  },
+  {
+    "title": "Energy-efficient deep Q-network: reinforcement learning for efficient routing protocol in wireless internet of things",
+    "authors": [
+      "Bhimshetty S.",
+      "Agughasi V. I."
+    ],
+    "venue": "Indonesian Journal of Electrical Engineering and Computer Science",
+    "detail": "33(2), 971-980",
+    "year": 2024,
+    "type": "Journal article",
+    "area": "Networks",
+    "doi": "10.11591/ijeecs.v33.i2.pp971-980",
+    "crossref_citations": 13,
+    "quartile": null
+  },
+  {
+    "title": "Advances in Thermal Imaging: A Convolutional Neural Network Approach for Improved Breast Cancer Diagnosis",
+    "authors": [
+      "Agughasi V. I.",
+      "Bhimshetty S.",
+      "Deepu R.",
+      "Mala M. V."
+    ],
+    "venue": "ICDCOT 2024, IEEE",
+    "detail": "1-7",
+    "year": 2024,
+    "type": "Conference paper",
+    "area": "Breast",
+    "doi": "10.1109/icdcot61034.2024.10515323",
+    "crossref_citations": 8,
+    "quartile": null
+  },
+  {
+    "title": "Effective Approach for Fine-Tuning Pre-Trained Models for the Extraction of Texts From Source Codes",
+    "authors": [
+      "Shruthi D.",
+      "Chethan H. K.",
+      "Agughasi V. I."
+    ],
+    "venue": "ITM Web of Conferences",
+    "detail": "65, 03004",
+    "year": 2024,
+    "type": "Conference paper",
+    "area": "Language and source code",
+    "doi": "10.1051/itmconf/20246503004",
+    "crossref_citations": 2,
+    "quartile": null
+  },
+  {
+    "title": "CX-Net: an efficient ensemble semantic deep neural network for ROI identification from chest-x-ray images for COPD diagnosis",
+    "authors": [
+      "Agughasi V. I.",
+      "Murali S."
+    ],
+    "venue": "Machine Learning: Science and Technology (IOP)",
+    "detail": "4(2), 025021",
+    "year": 2023,
+    "type": "Journal article",
+    "area": "Chest and lungs",
+    "doi": "10.1088/2632-2153/acd2a5",
+    "crossref_citations": 21,
+    "quartile": "Q1"
+  },
+  {
+    "title": "Semi-supervised labelling of chest x-ray images using unsupervised clustering for ground-truth generation",
+    "authors": [
+      "Agughasi V. I.",
+      "Murali S."
+    ],
+    "venue": "Applied Engineering and Technology",
+    "detail": "2(3), 188-202",
+    "year": 2023,
+    "type": "Journal article",
+    "area": "Chest and lungs",
+    "doi": "10.31763/aet.v2i3.1143",
+    "crossref_citations": 6,
+    "quartile": null
+  },
+  {
+    "title": "COPDNet: An Explainable ResNet50 Model for the Diagnosis of COPD from CXR Images",
+    "authors": [
+      "Agughasi V. I.",
+      "Murali S.",
+      "Honnaraju B."
+    ],
+    "venue": "IEEE INDISCON 2023",
+    "detail": "1-7",
+    "year": 2023,
+    "type": "Conference paper",
+    "area": "Chest and lungs",
+    "doi": "10.1109/indiscon58499.2023.10270604",
+    "crossref_citations": 10,
+    "quartile": null
+  },
+  {
+    "title": "xAI: An Explainable AI Model for the Diagnosis of COPD from CXR Images",
+    "authors": [
+      "Agughasi V. I.",
+      "Murali S."
+    ],
+    "venue": "IEEE ICDDS 2023",
+    "detail": "1-6",
+    "year": 2023,
+    "type": "Conference paper",
+    "area": "Chest and lungs",
+    "doi": "10.1109/icdds59137.2023.10434619",
+    "crossref_citations": 14,
+    "quartile": null
+  },
+  {
+    "title": "i-Net: a deep CNN model for white blood cancer segmentation and classification",
+    "authors": [
+      "Agughasi V. I.",
+      "Murali S."
+    ],
+    "venue": "International Journal of Advanced Technology and Engineering Exploration",
+    "detail": "9(95), 1448-1464",
+    "year": 2022,
+    "type": "Journal article",
+    "area": "Blood",
+    "doi": "10.19101/ijatee.2021.875564",
+    "crossref_citations": 14,
+    "quartile": null
+  },
+  {
+    "title": "ResNet-50 vs VGG-19 vs training from scratch: A comparative analysis of the segmentation and classification of Pneumonia from chest X-ray images",
+    "authors": [
+      "Agughasi V. I.",
+      "Murali S.",
+      "Deepu R.",
+      "Shivamurthy R. C."
+    ],
+    "venue": "Global Transitions Proceedings (Elsevier)",
+    "detail": "2(2), 375-381",
+    "year": 2021,
+    "type": "Journal article",
+    "area": "Chest and lungs",
+    "doi": "10.1016/j.gltp.2021.08.027",
+    "crossref_citations": 196,
+    "quartile": null
+  }
+]

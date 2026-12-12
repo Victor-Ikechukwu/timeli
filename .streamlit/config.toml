@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#0E6B72"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF3F3"
+textColor = "#12262B"
+linkColor = "#0E6B72"
+borderColor = "#CBD7D8"
+baseRadius = "small"
+font = "Barlow:https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap"
+headingFont = "Barlow:https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap"
+
+[browser]
+gatherUsageStats = false

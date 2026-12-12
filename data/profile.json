@@ -1,0 +1,218 @@
+{
+  "metrics": {
+    "scholar_citations": "596+",
+    "h_index": 12,
+    "i10_index": 13,
+    "scholar_as_of": "October 2026",
+    "crossref_as_of": "12 December 2026"
+  },
+  "links": {
+    "Google Scholar": "https://scholar.google.com/citations?user=bcs_pxMAAAAJ&hl=en",
+    "ORCID": "https://orcid.org/0000-0002-1175-3089",
+    "Scopus": "https://www.scopus.com/authid/detail.uri?authorId=58663521900",
+    "ResearchGate": "https://www.researchgate.net/profile/Victor-Ikechukwu-Agughasi",
+    "LinkedIn": "https://www.linkedin.com/in/victor-ikechukwu-agughasi/"
+  },
+  "email": "victor-csme@dsu.edu.in",
+  "focus": [
+    {
+      "name": "Chest imaging and lung disease",
+      "area": [
+        "Chest and lungs"
+      ],
+      "text": "Finding COPD, pneumonia and lung cancer on chest X-rays, from lung segmentation through to diagnosis."
+    },
+    {
+      "name": "Eye, breast and blood imaging",
+      "area": [
+        "Eye",
+        "Breast",
+        "Blood"
+      ],
+      "text": "Grading diabetic retinopathy, reading infrared breast thermograms, and classifying blood cells and blood cancers."
+    },
+    {
+      "name": "Trustworthy and explainable AI",
+      "area": [],
+      "text": "Checking whether a model is right for the right reasons: explanation quality, calibration, data leakage and labels."
+    },
+    {
+      "name": "Edge learning and efficient models",
+      "area": [
+        "Vision beyond the clinic",
+        "Networks"
+      ],
+      "text": "Compact networks and energy-aware routing for places with little bandwidth, power or hardware."
+    },
+    {
+      "name": "Language and source code intelligence",
+      "area": [
+        "Language and source code"
+      ],
+      "text": "Summarising source code and extracting text from it with fused and fine-tuned models."
+    }
+  ],
+  "phases": [
+    {
+      "years": "2021 to 2022",
+      "title": "Which network, and is transfer learning worth it?",
+      "text": "Comparisons of ResNet-50, VGG-19 and training from scratch on pneumonia X-rays, then a segmentation and classification network for blood cancer."
+    },
+    {
+      "years": "2023",
+      "title": "Finding COPD, and showing why",
+      "text": "CX-Net located the lung regions that matter. COPDNet and xAI added explanations to the diagnosis."
+    },
+    {
+      "years": "2024 to 2025",
+      "title": "One method, many images",
+      "text": "The work widened to infrared thermography, diabetic retinopathy and source code, with fine-tuning as the common thread."
+    },
+    {
+      "years": "2026 onward",
+      "title": "Can it be trusted, and will it run here?",
+      "text": "Current work audits models for leakage and calibration, combines several kinds of clinical data, and fits models on small devices."
+    }
+  ],
+  "presentations": [
+    {
+      "title": "An Explainable Multi-Stream Ensemble Framework for Lung Cancer Screening Using Chest X-ray, CT and Clinical Data",
+      "authors": "Agughasi V. I., Subba Reddy Y., Jinkathoti S., Rajesh T. M., Mala M. V.",
+      "event": "ICICCD 2026, UPES",
+      "date": "4-5 December 2026",
+      "status": "On the programme",
+      "area": "Chest and lungs"
+    },
+    {
+      "title": "An Efficient Dual-Stream MobileNetV3 Framework with Coordinate Attention for Edge-Based Plant Pathology Identification",
+      "authors": "Yogesh, Annu Priya, Ashish Raj, Amit Verma, Agughasi V. I.",
+      "event": "IEEE GICITE 2026, TU Berlin",
+      "date": "6-7 November 2026",
+      "status": "Best Paper Award",
+      "area": "Vision beyond the clinic"
+    },
+    {
+      "title": "A Foundation Model for Calibrated, Explainable, and Longitudinal Multi-Task Oculomics from Retinal Fundus Images",
+      "authors": "Jinkathoti S., Agughasi V. I.",
+      "event": "IC-STAR 2026, Lampung, Indonesia",
+      "date": "29 September 2026",
+      "status": "On the programme",
+      "area": "Eye"
+    },
+    {
+      "title": "Multimodal Computer Vision Framework for Non Invasive Anemia Screening Using Conjunctival and Fingernail Images",
+      "authors": "Agughasi V. I. (presenting author)",
+      "event": "ICSDE 2026, Lords Institute, Hyderabad",
+      "date": "21-22 August 2026",
+      "status": "Presented",
+      "area": "Blood"
+    },
+    {
+      "title": "Real-Time Discrimination of AI-Generated vs. Real Photography Using an Optimized Spatial Attention MobileNet Framework",
+      "authors": "Yogesh, Agughasi V. I., Randhawa P.",
+      "event": "ICSIST 2026, Rayat Bahra University, Mohali",
+      "date": "17-19 August 2026",
+      "status": "Presented",
+      "area": "Vision beyond the clinic"
+    }
+  ],
+  "in_progress": [
+    {
+      "topic": "Explanations that pulmonologists can check in COPD diagnosis",
+      "area": "Chest and lungs"
+    },
+    {
+      "topic": "AI in idiopathic pulmonary fibrosis, a scoping review",
+      "area": "Chest and lungs"
+    },
+    {
+      "topic": "Auditing machine learning for heart attack detection",
+      "area": "Heart"
+    },
+    {
+      "topic": "Explainable heart disease risk from routine clinical data",
+      "area": "Heart"
+    },
+    {
+      "topic": "A critical look at the evidence for AI in breast thermography",
+      "area": "Breast"
+    },
+    {
+      "topic": "Does an image that looks better to people work better for machines?",
+      "area": "Vision beyond the clinic"
+    },
+    {
+      "topic": "Camera-based flock health monitoring for poultry farms",
+      "area": "Vision beyond the clinic"
+    },
+    {
+      "topic": "Emotion recognition in Arabic",
+      "area": "Language and source code"
+    }
+  ],
+  "awards": [
+    {
+      "year": "2026",
+      "title": "Best Paper Award, IEEE GICITE 2026",
+      "text": "TU Berlin, 6-7 November 2026. Plant disease identification on edge devices, with Yogesh, Annu Priya, Ashish Raj and Amit Verma."
+    },
+    {
+      "year": "2026",
+      "title": "Third Prize, HACK 'A' COMM 2026",
+      "text": "All India Institute of Speech and Hearing, Mysuru, 26 October 2026. Adaptive AAC (augmentative and alternative communication) for children with cerebral palsy. The team represented Maharaja Institute of Technology."
+    },
+    {
+      "year": "2016",
+      "title": "Gold Medal, M.Sc. Computer Science",
+      "text": "Bangalore University, 2014 to 2016."
+    }
+  ],
+  "service": [
+    {
+      "year": "2026",
+      "title": "Panel member, Java Hackathon",
+      "text": "Dayananda Sagar University, 20 and 23 November 2026."
+    },
+    {
+      "year": "2026",
+      "title": "Medical elective, AI in Healthcare: Applications and Research Directions",
+      "text": "Two-week course for third-year MBBS students of CDSIMER, 22 June to 3 July 2026."
+    },
+    {
+      "year": "2026",
+      "title": "Member, International Association of Engineers (IAENG)",
+      "text": "Societies of Artificial Intelligence, Bioinformatics, Computer Science, Imaging Engineering and Scientific Computing."
+    },
+    {
+      "year": "2026",
+      "title": "Member, World Research Union",
+      "text": "Membership valid to 16 July 2027."
+    }
+  ],
+  "education": [
+    {
+      "years": "2019 to 2024",
+      "what": "Ph.D., Computer Science",
+      "where": "University of Mysore",
+      "note": "Thesis: Machine Learning Algorithm for the Diagnosis of Chronic Obstructive Pulmonary Disease from Chest X-ray Images"
+    },
+    {
+      "years": "2014 to 2016",
+      "what": "M.Sc., Computer Science (Gold Medalist)",
+      "where": "Bangalore University",
+      "note": ""
+    }
+  ],
+  "posts": [
+    {
+      "years": "June 2026 to present",
+      "what": "Senior Assistant Professor, Computer Science and Medical Engineering",
+      "where": "Dayananda Sagar University, Bengaluru"
+    },
+    {
+      "years": "2021 to 2026",
+      "what": "Assistant Professor, Computer Science and Engineering (AI)",
+      "where": "Maharaja Institute of Technology, Mysore"
+    }
+  ]
+}
