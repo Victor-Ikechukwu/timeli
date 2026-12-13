@@ -267,12 +267,24 @@ def publications():
               for p in PROFILE["presentations"]])
 
 
+def department():
+    st.title("Contributions to CS&ME, DSU")
+    lead(escape(PROFILE["dsu"]["intro"]))
+    for section in PROFILE["dsu"]["sections"]:
+        st.header(section["name"])
+        rows([(escape(i["when"]), escape(i["title"]),
+               escape(i["text"]) + (f'<br><span class="tag">{escape(i["status"])}</span>' if i["status"] else ""))
+              for i in section["items"]])
+    note("Conference papers from 2026 are listed under Publications, and awards under Awards.")
+
+
 def recognition():
-    st.title("Awards and service")
+    st.title("Awards and memberships")
     st.header("Awards")
     rows([(a["year"], escape(a["title"]), escape(a["text"])) for a in PROFILE["awards"]])
-    st.header("Teaching, panels and memberships")
+    st.header("Professional memberships")
     rows([(a["year"], escape(a["title"]), escape(a["text"])) for a in PROFILE["service"]])
+    st.page_link(PAGES["dsu"], label="Teaching, panels and roles at DSU", icon=":material/arrow_forward:")
 
 
 def people():
@@ -305,6 +317,7 @@ PAGES = {"home": st.Page(home, title="Home", default=True),
          "research": st.Page(research, title="Research", url_path="research"),
          "pubs": st.Page(publications, title="Publications", url_path="publications"),
          "awards": st.Page(recognition, title="Awards", url_path="awards"),
+         "dsu": st.Page(department, title="At DSU", url_path="dsu"),
          "people": st.Page(people, title="People", url_path="people")}
 
 st.logo(str(ASSETS / "timeli_logo_short.png"), size="large")

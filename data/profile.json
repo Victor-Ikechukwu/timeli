@@ -170,16 +170,6 @@
   "service": [
     {
       "year": "2026",
-      "title": "Panel member, Java Hackathon",
-      "text": "Dayananda Sagar University, 20 and 23 November 2026."
-    },
-    {
-      "year": "2026",
-      "title": "Medical elective, AI in Healthcare: Applications and Research Directions",
-      "text": "Two-week course for third-year MBBS students of CDSIMER, 22 June to 3 July 2026."
-    },
-    {
-      "year": "2026",
       "title": "Member, International Association of Engineers (IAENG)",
       "text": "Societies of Artificial Intelligence, Bioinformatics, Computer Science, Imaging Engineering and Scientific Computing."
     },
@@ -214,5 +204,66 @@
       "what": "Assistant Professor, Computer Science and Engineering (AI)",
       "where": "Maharaja Institute of Technology, Mysore"
     }
-  ]
+  ],
+  "dsu": {
+    "intro": "Work done for the Department of Computer Science and Medical Engineering (CS&ME), School of Engineering, Dayananda Sagar University, since joining on 1 June 2026.",
+    "sections": [
+      {
+        "name": "Roles in the department",
+        "items": [
+          {
+            "when": "2026 to present",
+            "title": "Research Coordinator, Department of CS&ME",
+            "text": "Coordinates the department's research. Mentors faculty and students on framing research problems, experimental design, reproducible evaluation and preparing manuscripts for indexed journals and IEEE and Springer conferences. Reviews manuscripts and revision responses before submission, with checks on references and honest reporting of results.",
+            "status": ""
+          },
+          {
+            "when": "2026",
+            "title": "Founder and lead, TIMELI Research Group",
+            "text": "Set up the department's research group on trustworthy AI for medical imaging and healthcare: chest X-ray, eye, breast and heart imaging, image quality, explainable AI and edge deployment.",
+            "status": ""
+          }
+        ]
+      },
+      {
+        "name": "Teaching across schools",
+        "items": [
+          {
+            "when": "22 June to 3 July 2026",
+            "title": "Medical elective, AI in Healthcare: Applications and Research Directions",
+            "text": "Designed and taught a two-week elective for third-year MBBS students of CDSIMER, run with the Department of Respiratory Medicine. Covered healthcare data and bias, diagnostic metrics and calibration, medical imaging AI, clinical language models and their risks, explainability and clinical validation, with a case study on chest X-ray pneumonia analysis.",
+            "status": ""
+          }
+        ]
+      },
+      {
+        "name": "Research funding and inventions",
+        "items": [
+          {
+            "when": "July 2026",
+            "title": "Co-PI, DSU Seed Grant 2026 proposal",
+            "text": "Virtual Reality Training for Pediatric Emergency Teams: Development and Mixed-Methods Evaluation. A joint project of the College of Nursing Sciences, CDSIMER, and the Department of CS&ME. PI R. T. Girija Rani; co-investigators Dr. Asha D. Benakappa and Dr. Rajesh T. M. 18 months, Rs. 4.95 lakh requested.",
+            "status": "Submitted"
+          },
+          {
+            "when": "August 2026",
+            "title": "Five invention disclosures for DSU",
+            "text": "Prepared through the university's invention disclosure process, with patent search requests and prior-approval forms. They cover chest radiograph reporting (one with CDSIMER), federated learning for medical imaging, cardiac triage and virtual-reality clinical training. Titles are withheld until the applications are filed.",
+            "status": "Before filing"
+          }
+        ]
+      },
+      {
+        "name": "Events and evaluation",
+        "items": [
+          {
+            "when": "20 and 23 November 2026",
+            "title": "Panel member, Java Hackathon 2026",
+            "text": "Evaluated student projects for technical soundness, use of Java, originality and presentation. Organised by the Department of Computer Science and Engineering (AI and ML), School of Engineering, DSU.",
+            "status": ""
+          }
+        ]
+      }
+    ]
+  }
 }
