@@ -226,6 +226,17 @@
         ]
       },
       {
+        "name": "Research recognition",
+        "items": [
+          {
+            "when": "6-7 November 2026",
+            "title": "Best Paper Award, IEEE GICITE 2026",
+            "text": "IEEE Germany-India Conference on Innovation, Technology and Engineering, TU Berlin. Awarded for \"An Efficient Dual-Stream MobileNetV3 Framework with Coordinate Attention for Edge-Based Plant Pathology Identification\", with Yogesh, Annu Priya, Ashish Raj and Amit Verma. Submitted with Dayananda Sagar University as the affiliation.",
+            "status": ""
+          }
+        ]
+      },
+      {
         "name": "Teaching across schools",
         "items": [
           {

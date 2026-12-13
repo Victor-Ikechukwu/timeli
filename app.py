@@ -275,7 +275,7 @@ def department():
         rows([(escape(i["when"]), escape(i["title"]),
                escape(i["text"]) + (f'<br><span class="tag">{escape(i["status"])}</span>' if i["status"] else ""))
               for i in section["items"]])
-    note("Conference papers from 2026 are listed under Publications, and awards under Awards.")
+    note("Conference papers from 2026 are listed under Publications, and all awards under Awards.")
 
 
 def recognition():
