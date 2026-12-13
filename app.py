@@ -17,7 +17,7 @@ st.set_page_config(page_title="TIMELI Research Group", page_icon=str(ASSETS / "t
 
 
 @st.cache_data
-def load(name, _mtime):
+def load(name, mtime):  # mtime is part of the cache key, so an edited file is re-read
     return json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))
 
 
